@@ -1,0 +1,24 @@
+# -----------------------------------------------------------------------------
+# BACKEND REQUIREMENTS (Django REST Framework)
+# -----------------------------------------------------------------------------
+# These dependencies are required for the AI Technical Manual Ingestion backend.
+# Run: pip install -r requirements.txt
+# -----------------------------------------------------------------------------
+
+# Primary Frameworks
+django>=4.2.0
+djangorestframework>=3.14.0
+django-cors-headers>=4.0.0
+
+# Document AI & File Handling
+PyPDF2>=3.0.0
+Pillow>=10.0.0
+python-multipart>=0.0.6
+
+# Database & Production
+psycopg2-binary>=2.9.0
+gunicorn>=21.2.0
+python-dotenv>=1.0.0
+
+# API Security
+djangorestframework-simplejwt>=5.3.0
